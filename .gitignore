@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+.AppleDouble
+
+# Visual Paradigm backups & locks
+*.bak_*
+*.vpp.bak*
+*.vpp.lck
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Temp
+*.tmp
+*.temp
